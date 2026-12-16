@@ -1,0 +1,15 @@
+{
+  "rows_after_cleaning": 16598,
+  "train_rows": 13278,
+  "test_rows": 3320,
+  "best_model": "Random Forest",
+  "metrics": [
+    {"model": "Random Forest", "MAE": 0.47412957134949324, "RMSE": 1.9754605404430747, "R2": 0.07114823454382913},
+    {"model": "Extra Trees", "MAE": 0.48859313724305914, "RMSE": 1.9765174194912176, "R2": 0.07015409008788798},
+    {"model": "Ridge Regression", "MAE": 0.4769986869073867, "RMSE": 1.9873890441333262, "R2": 0.05989692040905714},
+    {"model": "Median Baseline", "MAE": 0.4999819277108434, "RMSE": 2.088844956671521, "R2": -0.038537312518439615}
+  ],
+  "features": ["Platform", "Year", "Genre", "Publisher"],
+  "target": "Global_Sales",
+  "note": "Metrics are from a random held-out split of historical records; they do not guarantee future-market performance."
+}
